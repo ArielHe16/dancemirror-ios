@@ -6,7 +6,7 @@
 
 Ever left dance class knowing a move felt off but struggling to spot why on replay? DanceMirror puts your practice and your instructor's demo side by side on iOS. Line them up by the music, slow down to the same count, and see exactly what to work on in your next run.
 
-**For dancers practicing after class or learning from a demo video.** Start with one section you're already working on.
+**For dancers practicing after class or learning from a demo video.** Log a class with its style, length, and a quick note. When you have both clips, compare them in the same entry. Over time, your journal shows what you practiced, where you got stuck, and what changed.
 
 ## How a review works
 
