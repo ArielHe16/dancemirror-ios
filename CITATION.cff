@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you refer to DanceMirror in your work, please use the citation below."
+type: software
+version: "1.0.0"
+title: "DanceMirror for iOS"
+authors:
+  - family-names: "ArielHe16"
+repository-code: "https://github.com/ArielHe16/dancemirror-ios"
+url: "https://github.com/ArielHe16/dancemirror-ios"
+license: MIT
