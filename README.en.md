@@ -2,16 +2,19 @@
 
 [简体中文](README.md)
 
-**DanceMirror is an iOS app for reviewing dance practice.** Save your practice and an instructor's demonstration in one session, line them up with the music, and play them together. When a move is worth a closer look, capture both frames and note what you want to work on next.
+## See what changed on the same beat
 
-## What you can do
+Ever left dance class knowing a move felt off but struggling to spot why on replay? DanceMirror puts your practice and your instructor's demo side by side on iOS. Line them up by the music, slow down to the same count, and see exactly what to work on in your next run.
 
-- Keep a training journal with dance styles, class duration, notes, and videos. Browse it in a timeline or video grid and see training statistics over time.
-- Compare a demonstration with a practice video using synchronized playback, speed controls, and manual timing adjustments. Audio matching can estimate the initial offset.
-- Capture paired frames during playback and annotate them. On-device Apple Vision pose detection can also help surface frames with visible differences.
-- Export restorable backups or a collection of training media you can browse on a computer.
+**For dancers practicing after class or learning from a demo video.** Start with one section you're already working on.
 
-Training records and videos are stored on the device. Comparison and pose analysis run locally without an account or API key. Audio alignment depends on the quality of the recordings, and the suggested frames are a starting point for your own review.
+## How a review works
+
+1. **Get to the same beat.** Import the demo and your take. DanceMirror estimates the timing offset from the audio. Scrub or slow both clips together and fine-tune the offset when needed.
+2. **Spot the difference.** Capture both frames on the count you want to study. On count four, for example, your instructor's right elbow might be at chest height while yours is still at your waist.
+3. **Give yourself one thing to practice.** Add a note to the frame pair, such as “Lift the right elbow before count four.” The next time you open that session, the note is right there with the frames.
+
+Practice videos and records stay on your device. Apple Vision can help surface frames worth reviewing, and no account is required. Revisit sessions in the timeline or video grid, and export your records for backup.
 
 ## Run from source
 
