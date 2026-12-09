@@ -1,20 +1,32 @@
 # DanceMirror
 
-[简体中文](README.md)
+[简体中文](README.md) · [Run from source](#run-from-source)
 
-## See what changed on the same beat
+## See where your move differs on the same beat
 
-Ever left dance class knowing a move felt off but struggling to spot why on replay? DanceMirror puts your practice and your instructor's demo side by side on iOS. Line them up by the music, slow down to the same count, and see exactly what to work on in your next run.
+You finish a run and know one move felt off. DanceMirror puts your instructor's demo next to your practice on iOS. Line both up by the music, slow them down together, and look again at your arm placement, weight shift, or timing. Then give yourself one thing to work on in the next run.
 
-**For dancers practicing after class or learning from a demo video.** Log a class with its style, length, and a quick note. When you have both clips, compare them in the same entry. Over time, your journal shows what you practiced, where you got stuck, and what changed.
+<p align="center">
+  <img src="docs/screenshots/synced-playback.jpg" width="255" alt="Full-screen synchronized playback shows the instructor on the left and your practice on the right, with shared playback and capture controls">
+  <img src="docs/screenshots/keyframe-notes.jpg" width="255" alt="Keyframe comparison puts the two views of a move side by side with an editor for notes on the selected frame pair">
+</p>
 
-## How a review works
+### Get back to the beat you want to study
 
-1. **Get to the same beat.** Import the demo and your take. DanceMirror estimates the timing offset from the audio. Scrub or slow both clips together and fine-tune the offset when needed.
-2. **Spot the difference.** Capture both frames on the count you want to study. On count four, for example, your instructor's right elbow might be at chest height while yours is still at your waist.
-3. **Give yourself one thing to practice.** Add a note to the frame pair, such as “Lift the right elbow before count four.” The next time you open that session, the note is right there with the frames.
+Start with a section you're learning. Add a demo and your own take. DanceMirror estimates the time offset from the audio, gives you one scrubber for both videos, and lets you fine-tune the timing by hand.
 
-Practice videos and records stay on your device. Apple Vision can help surface frames worth reviewing, and no account is required. Revisit sessions in the timeline or video grid, and export your records for backup.
+Save both frames when you find a move worth studying. In the side step shown here, you can look at how low each dancer sinks and where their foot lands, then write down one thing to practice. On-device pose detection can also highlight joint-angle differences worth a closer look. [See the pose difference screen](docs/screenshots/pose-differences.jpg)
+
+### Keep a record of each practice
+
+Log the dance style, class length, and a note after class. When you have two clips, compare them in the same entry. Later, browse notes by date or filter your video library to see your own takes or instructor demos.
+
+<p align="center">
+  <img src="docs/screenshots/training-timeline.jpg" width="255" alt="Training timeline with class dates, dance styles, session lengths, notes, and video thumbnails">
+  <img src="docs/screenshots/video-library.jpg" width="255" alt="Dance video library with filters for all clips, your practice, or instructor demos">
+</p>
+
+Records and videos stay on the device. No account is required. Export a backup from the data management settings. Screenshots are from the iPhone app.
 
 ## Run from source
 
@@ -44,4 +56,4 @@ Use **Cite this repository** on GitHub or see [CITATION.cff](CITATION.cff) for t
 
 > ArielHe16. *DanceMirror for iOS* [Computer software]. https://github.com/ArielHe16/dancemirror-ios
 
-Report bugs or suggest changes in [GitHub Issues](https://github.com/ArielHe16/dancemirror-ios/issues). Share only media you have permission to make public.
+If you try it after a class, tell me what made it easier to spot a difference or where you got stuck. Share only media you have permission to make public. [Share feedback on GitHub](https://github.com/ArielHe16/dancemirror-ios/issues)
